@@ -1,20 +1,20 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import Contador from "./components/Contador";
+import MOT from "./components/MOT";
 
-export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+function App() {
+  return(
+    <main style={{padding: '2rem', textAlign: 'center'}}>
+      <section>
+        <h2>Ejercicio 2: Contador</h2>
+          <Contador/>
+      </section>
+
+      <section>
+        <h2>Ejercicio 3: Mostrar/Ocultar texto</h2>
+        <MOT/>
+      </section>
+    </main>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
